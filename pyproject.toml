@@ -1,5 +1,5 @@
 [project]
-name = "ansible-opencode"
+name = "ansible-role-opencode"
 license = "MIT"
 license-files = ["LICENSE"]
 readme = "README.md"
