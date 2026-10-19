@@ -9,6 +9,11 @@
     fail_msg: "Unsupported architecture: {{ ansible_facts.architecture }}"
     success_msg: "Supported architecture: {{ ansible_facts.architecture }}"
 
+- name: Assert tar is available on the target host
+  ansible.builtin.command: tar --version
+  changed_when: false
+  check_mode: false
+
 - name: Read CPU info
   ansible.builtin.slurp:
     src: /proc/cpuinfo

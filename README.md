@@ -14,6 +14,17 @@ the official installer (`https://opencode.ai/v2/install`):
 
 Make sure `~/.opencode/bin` is on `PATH` yourself if needed.
 
+Dependencies
+------------
+
+* `tar` must be available on the target host (present in essentially every
+  base Linux install; the role deliberately does not install it so that
+  home-directory installs work without root/sudo access).
+
+The role itself never escalates privileges. Install into a system path (e.g.
+`opencode_install_dir: /usr/local/bin`) by running the play with
+`become: true`.
+
 Role Variables
 --------------
 
